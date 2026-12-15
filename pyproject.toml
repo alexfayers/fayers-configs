@@ -1,7 +1,7 @@
 [project]
 name = "fayers-configs"
 version = "0.2.0"
-description = "Add your description here"
+description = "Shared lint configs (ruff and more) used across alexfayers' projects"
 readme = "README.md"
 authors = [
     { name = "alexfayers", email = "alex@fayers.com" },
