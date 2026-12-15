@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.1](https://github.com/alexfayers/fayers-configs/compare/v0.2.0...v0.2.1) (2026-12-15)
+
+
+### Bug Fixes
+
+* set the package description ([#7](https://github.com/alexfayers/fayers-configs/issues/7)) ([a1bec66](https://github.com/alexfayers/fayers-configs/commit/a1bec666f58bd2913ad4a3331fa19be615de533a))
+
 ## [0.2.0](https://github.com/alexfayers/fayers-configs/compare/v0.1.0...v0.2.0) (2026-12-15)
 
 
